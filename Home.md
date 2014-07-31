@@ -1,8 +1,8 @@
-# PyVision:
-
-## Computer Vision Toolkit 
+# PyVision: Computer Vision Toolkit 
 
 **Please excuse the mess.  We are migrating from our sourceforge site.**
+
+Welcome to the PyVision Wiki
 
 PyVision is an object-oriented Computer Vision Toolkit (BSD Licenses) that allows rapid prototyping and analysis of computer vision algorithms.  Using python as a foundation, this package provides a simple framework that unifies the Matlab like functionality of scipy/numpy, Open Computer Vision Library (opencv), and other vision and machine learning software packages.  In addition PyVision provides a set of analysis tools that allows the researcher to evaluate their algorithms in python or to export those results in csv format for analysis in Excel, R, or SAS.
 
