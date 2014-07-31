@@ -6,4 +6,4 @@
 * Tools
   * [[Eye Picker]]
 * Support
-  * [Forum]()
+  * [Forum](http://groups.google.com/group/pyvision)
