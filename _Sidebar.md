@@ -1,1 +1,3 @@
 * [[Home]]
+* Tools
+  * [[Eye Picker]]
