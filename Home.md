@@ -8,17 +8,17 @@ PyVision is an object-oriented Computer Vision Toolkit (BSD Licenses) that allow
 
 ##News and Announcements
 
-* [[WACV 2012 Tutorial| January 2, 2012 - PyVision and CSU Face Baseline tutorial at WACV...]]
+* [[January 2, 2012 - PyVision and CSU Face Baseline tutorial at WACV...|WACV 2012 Tutorial]]
 
-* [[IJCB 2011 Tutorial|July 10, 2011  - PyVision and CSU Face Baseline tutorial at IJCB...]]
+* [[July 10, 2011  - PyVision and CSU Face Baseline tutorial at IJCB...|IJCB 2011 Tutorial]]
 
-* [[Release 0.9.0 News|September 7, 2010  - New Release: Pyvision 0.9.0...]]
+* [[September 7, 2010  - New Release: Pyvision 0.9.0...|Release 0.9.0 News]]
 
-* [[Summer Updates 2009|August 24, 2008  - Summer Updates: FaceL and Forums...]]
+* [[August 24, 2009  - Summer Updates: FaceL and Forums...|Summer Updates 2009]]
 
-* [[EPyDoc and Videos|September 18, 2008  - Documentation and Videos...]]
+* [[September 18, 2008  - Documentation and Videos...|EPyDoc and Videos]]
 
-* [[PyVision Goes Public|March 3, 2008  - PyVision goes public...]]
+* [[March 3, 2008  - PyVision goes public...|PyVision Goes Public]]
 
 ## Installation and Downloads
 
