@@ -4,8 +4,8 @@ This was originally written because I could not find any good free tools for thi
 
 The tool is very general.   It will try to read any image with these extensions (case insensitive): PGM, PPM, BMP, JPG , JPEG, GIF, PNG, TIF,  TIFF, or PGM.  There is no limit to the number of points that can be selected.  The source code is also avalible in the [[Download | pyvision distribution]] so this tool can be modified to read other image formats or more complex directory structures.
 
-* [Download Eye Picker](http://sourceforge.net/project/showfiles.php?group_id=221814&package_id=320278) (Mac OS X / Windows)
-* **Cross platform source code is available with the pyvision distribution or go directly to the source file: [EyePicker.py](http://pyvision.svn.sourceforge.net/svnroot/pyvision/trunk/src/pyvision/gui/EyePicker.py) (requires wxPython).**
+* [Download Eye Picker](http://sourceforge.net/projects/pyvision/files/EyePicker/) (Mac OS X / Windows)
+* **Cross platform source code is available with the pyvision distribution or go directly to the source file: [EyePicker.py](https://github.com/bolme/pyvision/blob/master/src/pyvision/gui/EyePicker.py) (requires wxPython).**
 
 [[Image:EyeSelectorScreenShot.jpg|center]]
 
