@@ -1,9 +1,3 @@
-PyVision has been installed and tested on most systems.
-
-## Download
-
-
-
 ## Dependencies
 
 PyVision requires some standard scientific and computer vision python libraries to run correctly.  It is currently tested on Python 2.7 but it will probably work with Python 3.0 and above with only a little modification.
@@ -15,13 +9,30 @@ These packages are required:
 * OpenCV (2.4 or later)
 * Pillow
 
+These packages are recommended:
+* iPython
+* scikit-learn
+* scikit-image
+* Cython
+* Eclipse with PyDev or Spyder IDE
+
 ## Installation
+
+Currently PyVision should be downloaded from github using the command:
+
+`$ git clone https://github.com/bolme/pyvision.git`
+
+The PyVision `src` directory should also be added to your `PYTHONPATH` environment variable so that the package `pyvision` can be easily imported.  At some we would like a working `setup.py` script but this has not yet been implemented.
 
 ### Virtual Box
 
 ### MacOS X
 
-[MacPorts](http://www.macports.org) is recommended for getting the dependencies needed for PyVision.
+[MacPorts](http://www.macports.org) is recommended for getting the dependencies needed for PyVision.  The following command should install most dependencies:
+
+`$ sudo port install python27 py27-numpy py27-scipy py27-Pillow opencv +python27`
+
+Recommend packages can also be installed easily with MacPorts.
 
 ### Ubuntu
 
@@ -29,7 +40,7 @@ All dependencies can be obtained with the apt package manager in Ubuntu 14.04 LT
 
 ### Windows
 
-PyVision works well with [PythonXY](http://code.google.com/p/pythonxy/).  The easiest way to get things running is to do a full install.
+PyVision works well with [PythonXY](http://code.google.com/p/pythonxy/).  The easiest way to get things running is to do a full install which will install all required libraries as well as most recommend libraries.  PythonXY also comes with the Spyder development environment. 
 
 ### Other Systems
 
@@ -51,4 +62,3 @@ You can also try displaying an image to make sure that OpenCV HighGUI is install
     import pyvision as pv
     im = pv.Image(pv.BABOON)
     im.show()
-
