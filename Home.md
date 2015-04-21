@@ -2,7 +2,7 @@
 
 **Please excuse the mess.  We are migrating from our sourceforge site.**
 
-[Click here to jump to exit the wiki and jump to the pyvision github page.](http://github.com/bolme/pyvision)
+[Click here to exit the wiki and jump to the pyvision github page.](http://github.com/bolme/pyvision)
 
 ##Welcome to the PyVision Wiki
 
