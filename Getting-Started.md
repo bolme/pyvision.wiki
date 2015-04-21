@@ -1,1 +1,1 @@
-For now check out our slides from [WACV 2011](https://sites.google.com/site/svohara/welcome/wacv2012pyvisiontutorial)
+For now check out our slides from [WACV 2012](https://sites.google.com/site/svohara/welcome/wacv2012pyvisiontutorial)
