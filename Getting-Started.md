@@ -12,3 +12,5 @@ Here are some links to the core classes you may need to get started:
 * [Perspective Transformations](http://bolme.github.io/pyvision_docs/toc-pyvision.types.Perspective-module.html)
 
 Also check out the [sample and tutorial code](https://github.com/bolme/pyvision/tree/master/samples) in the "samples" directory.
+
+Unit tests are also a good place to find sample code.
