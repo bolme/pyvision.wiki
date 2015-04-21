@@ -7,7 +7,7 @@ Here are some links to the core classes you may need to get started:
 * [Image and Annotations](http://bolme.github.io/pyvision_docs/pyvision.types.img.Image-class.html)
 * [Video and Webcam](http://bolme.github.io/pyvision_docs/toc-pyvision.types.Video-module.html)
 * [Point](http://bolme.github.io/pyvision_docs/pyvision.types.Point.Point-class.html)
-* [Rect](http://bolme.github.io/pyvision_docs/index.html)
+* [Rect](http://bolme.github.io/pyvision_docs/pyvision.types.Rect.Rect-class.html)
 * [Affine Transformations](http://bolme.github.io/pyvision_docs/toc-pyvision.types.Affine-module.html)
 * [Perspective Transformations](http://bolme.github.io/pyvision_docs/toc-pyvision.types.Perspective-module.html)
 
