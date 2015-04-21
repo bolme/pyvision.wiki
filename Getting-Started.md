@@ -1,0 +1,1 @@
+For now check out our slides from [WACV 2011](http://www.cs.colostate.edu/~cs510/yr2012/Progress/ProgressMedia/CSU_pyvision_Tutorial_CS510.pdf)
