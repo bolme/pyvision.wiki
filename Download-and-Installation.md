@@ -42,6 +42,8 @@ All dependencies can be obtained with the apt package manager in Ubuntu 14.04 LT
 
 PyVision works well with [PythonXY](http://code.google.com/p/pythonxy/).  The easiest way to get things running is to do a full install which will install all required libraries as well as most recommend libraries.  PythonXY also comes with the Spyder development environment. 
 
+[WinPython](http://winpython.sourceforge.net) also has most dependencies but will require manual installation of the OpenCV library.  
+
 ### Other Systems
 
 PyVision has been tested and runs on the following embedded development boards.  Installation is similar to Ubuntu 14.04 LTS:
