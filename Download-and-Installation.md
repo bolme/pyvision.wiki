@@ -8,13 +8,20 @@ These packages are required:
 * Scipy
 * OpenCV (2.4 or later)
 * Pillow
+* scikit-learn
+* scikit-image
 
 These packages are recommended:
 * iPython
-* scikit-learn
-* scikit-image
 * Cython
+* sympy
+* statsmodels
+* pip
+
+There are also some recommended tools for working with python, images, and videos:
 * Eclipse with PyDev or Spyder IDE
+* ImageMagick
+* ffmpeg
 
 ## Installation
 
@@ -30,17 +37,29 @@ The PyVision `src` directory should also be added to your `PYTHONPATH` environme
 
 [MacPorts](http://www.macports.org) is recommended for getting the dependencies needed for PyVision.  The following command should install most dependencies:
 
-`$ sudo port install python27 py27-numpy py27-scipy py27-Pillow opencv +python27`
+    sudo port install python27 py27-numpy py27-scipy  py27-scikit-learn py27-scikit-image  py27-Pillow opencv +python27
 
 Recommend packages can also be installed easily with MacPorts.
+
+    sudo port install py27-ipython py27-statsmodels py27-cython py27-ipyparallel py27-notebook py27-pip py27-sympy ffmpeg ImageMagick
+
+Finally you want to make sure that MacPorts is used by default from the command line.
+
+    sudo port select --set python python27
+    sudo port select --set python2 python27
+    sudo port select --set cython cython27
+    sudo port select --set ipython py27-ipython
+    sudo port select --set ipython2 py27-ipython
+    sudo port select --set pip pip27
+    sudo port select --set py-sympy py27-sympy 
 
 Note: MacPorts now installs OpenCV 3.1.0.  This removes a lot of old OpenCV 1.* functionality that was used by pyvision.  To install version 2.4.11 run the following commands:
 
 
-    $ sudo port deactivate opencv
-    $ svn checkout -r 134472 https://svn.macports.org/repository/macports/trunk/dports/graphics/opencv opencv_port
-    $ cd opencv_port
-    $ sudo port install +python27
+    sudo port deactivate opencv
+    svn checkout -r 134472 https://svn.macports.org/repository/macports/trunk/dports/graphics/opencv opencv_port
+    cd opencv_port
+    sudo port install +python27
 
 [See this guide from MacPorts](https://trac.macports.org/wiki/howto/InstallingOlderPort)
 
