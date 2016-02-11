@@ -34,6 +34,15 @@ The PyVision `src` directory should also be added to your `PYTHONPATH` environme
 
 Recommend packages can also be installed easily with MacPorts.
 
+Note: MacPorts now installs OpenCV 3.1.0.  This removes a lot of old OpenCV 1.* functionality that was used by pyvision.  To install version 2.4.11 run the following commands:
+
+`$ sudo port deactivate opencv`
+`$ svn checkout -r 134472 https://svn.macports.org/repository/macports/trunk/dports/graphics/opencv opencv_port`
+`$ cd opencv_port`
+`$ sudo port install +python27`
+
+[See this guide from MacPorts](https://trac.macports.org/wiki/howto/InstallingOlderPort)
+
 ### Ubuntu
 
 All dependencies can be obtained with the apt package manager in Ubuntu 14.04 LTS.  PyVision should also work with most other modern flavors of linux as long as the dependencies are installed correctly.
