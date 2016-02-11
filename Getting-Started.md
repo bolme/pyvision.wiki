@@ -1,3 +1,5 @@
+For installation first see our [[Download and Installation]] page.
+
 For now check out our slides from [WACV 2012](https://sites.google.com/site/svohara/welcome/wacv2012pyvisiontutorial).
 
 You can also check out the API documentation:
