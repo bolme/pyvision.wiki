@@ -41,7 +41,7 @@ The PyVision `src` directory should also be added to your `PYTHONPATH` environme
 
 Recommend packages can also be installed easily with MacPorts.
 
-    sudo port install py27-ipython py27-statsmodels py27-cython py27-ipyparallel py27-notebook py27-pip py27-sympy ffmpeg ImageMagick
+    sudo port install py27-ipython py27-theano py27-statsmodels py27-cython py27-ipyparallel py27-notebook py27-pip py27-sympy ffmpeg ImageMagick py27-theano 
 
 Finally you want to make sure that MacPorts is used by default from the command line.
 
