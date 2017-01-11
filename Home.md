@@ -32,7 +32,7 @@ PyVision is currently a research project and developers are encouraged to keep u
     - [CSU Baseline Algorithms 2011](http://www.cs.colostate.edu/facerec/algorithms/baselines2011.php)
 
 ## Documentation
-Coming Soon...
+[Online API Documentation](http://bolme.github.io/pyvision_docs/index.html)
 
 ## Releases
 Sourceforge Download: [http://sourceforge.net/project/showfiles.php?group_id=221814&package_id=267963 Latest Release]
