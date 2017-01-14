@@ -8,3 +8,5 @@
   * [[Eye Picker]]
 * Support
   * [Forum](http://groups.google.com/group/pyvision)
+* See Also
+  * [PyVision3](http://github.com/svohara/pyvision3)
