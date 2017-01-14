@@ -39,7 +39,7 @@ PyVision is currently a research project and developers are encouraged to keep u
   * [Online API Documentation](http://bolme.github.io/pyvision_docs/index.html)
 
 ## Releases
-Sourceforge Download: [http://sourceforge.net/project/showfiles.php?group_id=221814&package_id=267963 Latest Release]
+* [Release 1.1.0](https://github.com/bolme/pyvision/releases)
 * [[Release_0.9.1|0.9.1 Coming Soon]] - Get a preview of features coming in the next release.
 * [[Release_0.9.0|0.9.0 Released in September 2010]] - This version will support OpenCV 2.1 with the new python bindings and will also include directory structure and naming convention cleanup.
 * 0.8.1 Released in July 2010 -  This contains a number of bug fixes and additions and is the last release that supports OpenCV 1.0 with the swig python bindings.
