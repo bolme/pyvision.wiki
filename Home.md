@@ -8,6 +8,8 @@ PyVision is an object-oriented Computer Vision Toolkit (BSD Licenses) that allow
 
 ##News and Announcements
 
+* [[January 14, 2017 - Support for OpenCV 3...|Support for OpenCV 3]]
+
 * [[January 2, 2012 - PyVision and CSU Face Baseline tutorial at WACV...|WACV 2012 Tutorial]]
 
 * [[July 10, 2011  - PyVision and CSU Face Baseline tutorial at IJCB...|IJCB 2011 Tutorial]]
@@ -32,7 +34,9 @@ PyVision is currently a research project and developers are encouraged to keep u
     - [CSU Baseline Algorithms 2011](http://www.cs.colostate.edu/facerec/algorithms/baselines2011.php)
 
 ## Documentation
-[Online API Documentation](http://bolme.github.io/pyvision_docs/index.html)
+  * [[Download and Installation]]
+  * [[Getting Started]]
+  * [Online API Documentation](http://bolme.github.io/pyvision_docs/index.html)
 
 ## Releases
 Sourceforge Download: [http://sourceforge.net/project/showfiles.php?group_id=221814&package_id=267963 Latest Release]
