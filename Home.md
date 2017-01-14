@@ -8,7 +8,7 @@ PyVision is an object-oriented Computer Vision Toolkit (BSD Licenses) that allow
 
 ##News and Announcements
 
-* [[January 14, 2017 - Support for OpenCV 3...|Support for OpenCV 3]]
+* [[January 14, 2017 - Support for OpenCV 3 and PyVision3...|Support for OpenCV 3 and PyVision3]]
 
 * [[January 2, 2012 - PyVision and CSU Face Baseline tutorial at WACV...|WACV 2012 Tutorial]]
 
