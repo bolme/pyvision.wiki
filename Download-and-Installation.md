@@ -23,7 +23,12 @@ There are also some recommended tools for working with python, images, and video
 * ImageMagick
 * ffmpeg
 
-## Installation
+## Installation From PIP
+
+    $ pip install pyvision_toolkit
+    $ python -c "import pyvision as pv; pv.test()"
+
+## Installation From Source
 
 Currently PyVision should be downloaded from github using the command:
 
