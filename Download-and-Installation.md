@@ -6,12 +6,12 @@ These packages are required:
 * Python 2.7
 * Numpy
 * Scipy
-* OpenCV (2.4 or later)
 * Pillow
 * scikit-learn
 * scikit-image
 
 These packages are recommended:
+* OpenCV (2.4 or later)
 * iPython
 * Cython
 * sympy
