@@ -2,11 +2,11 @@
 
 [Click here to exit the wiki and jump to the pyvision github page.](http://github.com/bolme/pyvision)
 
-##Welcome to the PyVision Wiki
+## Welcome to the PyVision Wiki
 
 PyVision is an object-oriented Computer Vision Toolkit (BSD Licenses) that allows rapid prototyping and analysis of computer vision algorithms.  Using python as a foundation, this package provides a simple framework that unifies the Matlab like functionality of scipy/numpy, Open Computer Vision Library (opencv), and other vision and machine learning software packages.  In addition PyVision provides a set of analysis tools that allows the researcher to evaluate their algorithms in python or to export those results in csv format for analysis in Excel, R, or SAS.
 
-##News and Announcements
+## News and Announcements
 
 * [[January 14, 2017 - Support for OpenCV 3 and PyVision3...|Support for OpenCV 3 and PyVision3]]
 
@@ -46,7 +46,7 @@ PyVision is currently a research project and developers are encouraged to keep u
 * 0.8.0 Released in June 2009 - Support for FaceL.
 
 
-##Credit
+## Credit
 See also [[Contributors]]. 
 
 If you use PyVision in your own research  please cite this website in your publications:
